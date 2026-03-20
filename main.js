@@ -7,7 +7,7 @@ class InicioScene extends Phaser.Scene {
 
     preload(){
         // Carga la imagen del fondo para la pantalla de inicio
-        this.load.image("fondoInicio","../img/fondo.jpg");
+        this.load.image("fondoInicio","fondo.jpg");
     }
 
     create(){
